@@ -1,0 +1,7 @@
+7/7/2026 8:53:01 PM
+Creating world - Seed: 1632184059 Width: 4200, Height: 1200, Evil: -1, IsExpert: False
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Terraria.Main.WriteFancyWorldLoadErrorToConsole()
+   at Terraria.Main.DedServ()
+   at Terraria.Program.RunGame()
+

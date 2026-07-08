@@ -1,0 +1,16 @@
+{
+  "fixed": {
+    "file_version": "0.1.0.0",
+    "product_version": "0.1.0.0"
+  },
+  "info": {
+    "0000": {
+      "ProductVersion": "0.1.0",
+      "CompanyName": "UBGHyper",
+      "FileDescription": "HyperHoster — self-hosted game servers",
+      "LegalCopyright": "Copyright © 2026 UBGHyper",
+      "ProductName": "HyperHoster",
+      "Comments": "Part of the UBGHyper ecosystem"
+    }
+  }
+}
